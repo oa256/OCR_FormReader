@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "NQBEWAjlKKQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\olaoluwaakinlade\\OneDrive - Globus Bank Limited\\Desktop\\AccountOpening_FormReader\\AccountOpeningFormReader\\AccountOpeningFormReader\\AccountOpeningFormReader.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\olaoluwaakinlade\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.11\\microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "C:\\Users\\olaoluwaakinlade\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\olaoluwaakinlade\\.nuget\\packages\\microsoft.win32.systemevents\\6.0.0\\microsoft.win32.systemevents.6.0.0.nupkg.sha512",
+    "C:\\Users\\olaoluwaakinlade\\.nuget\\packages\\system.drawing.common\\6.0.0\\system.drawing.common.6.0.0.nupkg.sha512",
+    "C:\\Users\\olaoluwaakinlade\\.nuget\\packages\\system.reflection.emit\\4.7.0\\system.reflection.emit.4.7.0.nupkg.sha512",
+    "C:\\Users\\olaoluwaakinlade\\.nuget\\packages\\tesseract\\5.2.0\\tesseract.5.2.0.nupkg.sha512",
+    "C:\\Users\\olaoluwaakinlade\\.nuget\\packages\\tesseract.drawing\\5.2.0\\tesseract.drawing.5.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,6 @@
+@AccountOpeningFormReader_HostAddress = http://localhost:5221
+
+GET {{AccountOpeningFormReader_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
